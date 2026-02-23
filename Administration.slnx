@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Administration.API/Administration.API.csproj" />
+  </Folder>
+  <Folder Name="/src/Administration.Modules/" />
+  <Folder Name="/src/Administration.Modules/Users/">
+    <Project Path="src/Administration.Modules/Users/Users.Application/Users.Application.csproj" />
+    <Project Path="src/Administration.Modules/Users/Users.Domain/Users.Domain.csproj" />
+    <Project Path="src/Administration.Modules/Users/Users.Infrastructure/Users.Infrastructure.csproj" />
+  </Folder>
+</Solution>
